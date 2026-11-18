@@ -7,7 +7,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && node scripts/export-brand-css.cjs",
     "test": "npm run build && node --test test/"
   },
   "devDependencies": {
